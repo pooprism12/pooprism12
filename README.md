@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="sleep.svg" alt="i need to sleep... need to sleep">
+<img src="sleep.svg" alt="I want to sleep... need to sleep...">
 
 <img src="mew.webp" alt="Mew" width="100%">
 
