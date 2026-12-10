@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F4A7C9&center=true&vCenter=true&width=600&lines=%F0%9F%A6%AD+i+like+to+sleep;and+need+to+sleep+%F0%9F%92%A4" alt="i like to sleep... need to sleep">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F4A7C9&center=true&vCenter=true&width=600&lines=i+need+to+sleep...;need+to+sleep+%F0%9F%9B%8C" alt="i need to sleep... need to sleep">
 
 <img src="mew.webp" alt="Mew" width="100%">
 
