@@ -11,6 +11,6 @@
 .ᐟ Loves pokémon
 
 ### Languages I'm familiar with:
-<img src="https://skillicons.dev/icons?i=python,c,html" alt="Python, C, HTML">
+<img src="https://skillicons.dev/icons?i=python,java,c,html,mysql" alt="Python, Java, C, HTML, SQL">
 
 </div>
