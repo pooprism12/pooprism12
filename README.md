@@ -13,4 +13,15 @@
 ### Languages I'm familiar with:
 <img src="https://skillicons.dev/icons?i=python,java,c,html,mysql" alt="Python, Java, C, HTML, SQL">
 
+<table>
+  <tr>
+    <th width="50%"><h3>Highlight</h3></th>
+    <th width="50%"><h3>Recently Finished</h3></th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/pooprism12/uroniaerovna"><img src="card-highlight.svg" alt="uroniaerovna" width="100%"></a></td>
+    <td><a href="https://github.com/Dmeymen/datasheet-rag-chat"><img src="card-recent.svg" alt="datasheet-rag-chat" width="100%"></a></td>
+  </tr>
+</table>
+
 </div>
