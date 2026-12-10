@@ -1,3 +1,3 @@
 Hi
 
-<img src="mew.webp" alt="Mew" width="540">
+<img src="mew.webp" alt="Mew" width="100%">
