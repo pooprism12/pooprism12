@@ -13,7 +13,7 @@
 ### Languages I'm familiar with:
 <img src="https://skillicons.dev/icons?i=python,java,c,html,mysql" alt="Python, Java, C, HTML, SQL">
 
-<br>
+&nbsp;
 
 <table>
   <tr>
